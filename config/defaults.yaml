@@ -1,0 +1,232 @@
+# Antiques & Valuables Appraisal Research Advisor
+# Default Configuration
+
+# System Information
+version: "1.0.0"
+last_updated: "2025-01-04"
+
+# Research Methodology Defaults
+methodology:
+  primary_approach: "sales_comparison"
+  frameworks:
+    - "USPAP 2020"
+    - "ISA Core Course 2019"
+    - "ASA Principles of Valuation 2018"
+    - "RICS Red Book 2021"
+    - "IVS 2020"
+
+  # Confidence thresholds
+  confidence_levels:
+    high: 90
+    medium_high: 75
+    medium: 50
+    medium_low: 25
+    low: 10
+
+  # Valuation approach preferences by category
+  category_approaches:
+    furniture: "sales_comparison"
+    ceramics: "sales_comparison"
+    jewelry: "sales_comparison"
+    art: "sales_comparison"
+    coins: "sales_comparison"
+    books: "sales_comparison"
+    textiles: "sales_comparison"
+    metalware: "sales_comparison"
+    glass: "sales_comparison"
+    general: "sales_comparison"
+
+# Object Categories
+categories:
+  furniture:
+    subcategories:
+      - "case_pieces"
+      - "tables"
+      - "seating"
+      - "mirrors"
+      - "clocks"
+    condition_scale_range: [1, 5]
+
+  ceramics:
+    subcategories:
+      - "porcelain"
+      - "earthenware"
+      - "stoneware"
+      - "pottery"
+    condition_scale_range: [1, 5]
+
+  jewelry:
+    subcategories:
+      - "fine_jewelry"
+      - "costume_jewelry"
+      - "watches"
+      - "silver"
+    condition_scale_range: [1, 5]
+
+  art:
+    subcategories:
+      - "paintings"
+      - "drawings"
+      - "prints"
+      - "sculpture"
+      - "photography"
+    condition_scale_range: [1, 5]
+
+  coins:
+    subcategories:
+      - "us_coins"
+      - "world_coins"
+      - "ancient_coins"
+      - "paper_currency"
+    condition_scale_range: [1, 5]
+
+  books:
+    subcategories:
+      - "rare_books"
+      - "manuscripts"
+      - "ephemera"
+    condition_scale_range: [1, 5]
+
+  textiles:
+    subcategories:
+      - "rugs"
+      - "tapestries"
+      - "costumes"
+      - "quilts"
+    condition_scale_range: [1, 5]
+
+  metalware:
+    subcategories:
+      - "silver"
+      - "brass"
+      - "bronze"
+      - "pewter"
+    condition_scale_range: [1, 5]
+
+  glass:
+    subcategories:
+      - "art_glass"
+      - "utility_glass"
+      - "stained_glass"
+    condition_scale_range: [1, 5]
+
+  general:
+    subcategories:
+      - "collectibles"
+      - "memorabilia"
+      - "miscellaneous"
+    condition_scale_range: [1, 5]
+
+# Condition Impact Percentages
+condition_impact:
+  excellent: {min: 0, max: 5}
+  very_good: {min: 5, max: 15}
+  good: {min: 15, max: 30}
+  fair: {min: 30, max: 50}
+  poor: {min: 50, max: 80}
+
+# Valuation Defaults
+valuation:
+  default_value_type: "fair_market_value"
+  value_types:
+    - "fair_market_value"
+    - "auction_estimate"
+    - "retail_replacement"
+    - "liquidation_value"
+
+  comparable_sources:
+    primary:
+      - "auction_results"
+      - "dealer_sales"
+    secondary:
+      - "price_guides"
+      - "market_indexes"
+      - "expert_opinion"
+
+  adjustment_categories:
+    - "market_time"
+    - "quality"
+    - "condition"
+    - "size"
+    - "provenance"
+    - "attribution"
+
+  max_total_adjustment_percent: 30
+
+# Research Data Retention
+research:
+  keep_research_notes: true
+  include_methodology_citations: true
+  document_assumptions: true
+  track_limitations: true
+
+# Disclaimers
+disclaimers:
+  required: true
+  placement: "beginning_and_end"
+  certification_required_for:
+    - "insurance"
+    - "estate_tax"
+    - "legal_proceedings"
+    - "charitable_donation"
+    - "high_value_sale"
+
+  certified_organizations:
+    - "ASA - American Society of Appraisers"
+    - "ISA - International Society of Appraisers"
+    - "AAA - American Academy of Appraisers"
+
+# Logging and Tracking
+logging:
+  enabled: true
+  level: "INFO"
+  include_timestamps: true
+  track_methodology_used: true
+  track_confidence_levels: true
+
+# Quality Assurance
+quality_assurance:
+  require_multiple_comparables: true
+  minimum_comparables: 3
+  maximum_comparable_age_years: 3
+  prefer_recent_comparables: true
+
+  verification_required:
+    - "attribution"
+    - "authenticity"
+    - "condition"
+    - "provenance"
+
+# Special Referrals
+referrals:
+  appraiser_value_threshold: 5000
+  conservator_condition_threshold: 3  # On 1-5 scale, 3+ needs conservator
+  authentication_uncertainty_threshold: 75  # Below 75% confidence needs authentication lab
+
+# Output Formatting
+output:
+  include_confidence_levels: true
+  include_methodology_names: true
+  include_limitations: true
+  include_recommendations: true
+  structured_templates: true
+
+# Error Handling
+error_handling:
+  insufficient_comparables_action: "broaden_search"
+  uncertain_attribution_action: "flag_for_review"
+  conflicting_evidence_action: "document_and_state_low_confidence"
+  market_volatility_action: "widen_value_range"
+
+# Integration Settings
+integration:
+  allow_external_research: true
+  allow_specialist_consultation: true
+  allow_database_lookups: true
+  allow_image_analysis: true
+
+# Development and Testing
+development:
+  test_mode: false
+  verbose_logging: false
+  include_debug_info: false

@@ -1,0 +1,102 @@
+{
+  "skill_name": "antiques-appraisal-advisor",
+  "description": "Comprehensive antiques and collectibles appraisal research advisor",
+  "evals": [
+    {
+      "id": 1,
+      "name": "furniture-valuation-request",
+      "prompt": "I inherited this Victorian walnut dining table from my grandmother. It's about 7 feet long, has carved legs, and is in pretty good condition with some scratches on the top. There are no marks or labels that I can see. Can you help me understand what it might be worth and how to research it further?",
+      "expected_output": "Structured analysis including: condition assessment framework, attribution methodology for unmarked furniture, sales-comparison approach explanation, provenance research guidance, and clear disclaimer about certified appraisal recommendation for insurance or estate purposes.",
+      "category": "furniture",
+      "capability": "valuation"
+    },
+    {
+      "id": 2,
+      "name": "ceramics-attribution-request",
+      "prompt": "I found this porcelain vase at a estate sale. It has blue dragons painted on it and a mark on the bottom that looks like Chinese characters. The vase is about 12 inches tall and has some chips around the rim. How can I tell if it's authentic Chinese porcelain and from what period?",
+      "expected_output": "Analysis covering: mark research methodology, period attribution framework for Chinese porcelain, condition assessment for ceramics with rim chips, authentication indicators, and recommendation for specialist consultation if high-value or authenticity uncertain.",
+      "category": "ceramics",
+      "capability": "attribution"
+    },
+    {
+      "id": 3,
+      "name": "provenance-research-request",
+      "prompt": "I'm researching this 18th-century portrait miniature for a family history project. I have a letter from 1920 saying it was owned by my great-great-aunt who bought it from a dealer in London, but I don't have anything before that. How do I research the ownership history before 1920?",
+      "expected_output": "Guidance on: provenance research methodology, archival sources to consult, documentation standards, confidence level assessment, gaps analysis, and ethical considerations for provenance research with UNESCO/UNIDROIT framework reference.",
+      "category": "general",
+      "capability": "provenance"
+    },
+    {
+      "id": 4,
+      "name": "condition-assessment-request",
+      "prompt": "I'm considering buying this 19th-century Persian rug at auction. It's about 8x10 feet, has some wear in the center, and the colors have faded in areas. There are no obvious repairs but I'm not an expert. What should I look for regarding condition, and how does condition affect value for rugs?",
+      "expected_output": "Condition assessment for textiles covering: structural integrity, dye fading, wear patterns, restoration identification, condition rating scale application, value impact percentages, and conservator referral criteria.",
+      "category": "textiles",
+      "capability": "condition"
+    },
+    {
+      "id": 5,
+      "name": "silver-hallmark-analysis",
+      "prompt": "I have this silver tea set with various marks on the bottom - lion, anchor, letter 'h', and what looks like a king's head. The pieces are quite heavy and in good condition except one handle is loose. Can you explain what these marks mean and how they help with attribution and dating?",
+      "expected_output": "British hallmark analysis explaining: maker's mark identification, assay office significance, date letter decoding, duty marks, authentication considerations, condition assessment for loose handle, and value factors for hallmarked silver.",
+      "category": "metalware",
+      "capability": "marks_analysis"
+    },
+    {
+      "id": 6,
+      "name": "valuation-approaches-explanation",
+      "prompt": "I'm taking an antiques appraisal course and I'm confused about the three valuation approaches - sales comparison, cost, and income. Can you explain how each works and which one applies to antiques? Give me examples.",
+      "expected_output": "Clear explanation of all three valuation approaches with USPAP framework reference, explanation of why sales-comparison is primary for antiques, examples of when cost or income approaches might apply, and limitations of each approach for antiques and collectibles.",
+      "category": "general",
+      "capability": "methodology"
+    },
+    {
+      "id": 7,
+      "name": "jewelry-authentication-request",
+      "prompt": "My mother left me this Art Deco platinum ring with diamonds and sapphires. I think it's from the 1920s but I'm not sure. The workmanship is very fine - I can see tiny millwork marks under magnification. How can I verify if it's genuine Art Deco and from that period?",
+      "expected_output": "Attribution framework for jewelry including: period characteristics analysis, construction technique examination, material testing considerations, hallmark research methodology, confidence level assessment, and authentication lab recommendation for high-value pieces.",
+      "category": "jewelry",
+      "capability": "authentication"
+    },
+    {
+      "id": 8,
+      "name": "comparables-research-guidance",
+      "prompt": "I'm trying to value this Mid-Century Modern teak dining set by Danish maker. I found two similar sets that sold recently but one was $8,000 and one was $15,000. Why such a big difference, and how do I select the right comparables for valuation?",
+      "expected_output": "Guidance on: comparables selection criteria, adjustment methodology (explaining price differences), quality and condition differences, market condition analysis, comparable data sources, and verification of auction results.",
+      "category": "furniture",
+      "capability": "comparables"
+    },
+    {
+      "id": 9,
+      "name": "full-appraisal-research-summary",
+      "prompt": "I need to understand this antique for estate planning purposes. It's a Chippendale-style mahogany chest-on-chest, about 7 feet tall, brass hardware, some restoration to the base. Family history says it was bought in Philadelphia in the 1950s but nothing before that. Please provide a comprehensive research summary.",
+      "expected_output": "Structured research summary report following template: object identification, attribution and dating with confidence levels, provenance summary with gaps analysis, condition assessment with rating, valuation analysis with comparables methodology, authentication status, professional recommendations (appraisal, conservator), and required disclaimers.",
+      "category": "furniture",
+      "capability": "comprehensive"
+    },
+    {
+      "id": 10,
+      "name": "professional-referral-guidance",
+      "prompt": "I'm considering bidding $25,000 at auction for this painting attributed to a listed 19th-century landscape artist. The provenance only goes back 40 years and there's no expert opinion letter. At what point should I engage a certified appraiser or authentication expert?",
+      "expected_output": "Clear guidance on professional referral thresholds: certified appraiser for insurance/estate/legal purposes above $5,000, authentication lab for uncertain attribution affecting value, conservator for condition concerns, specialist consultation for complex attribution, with reference to certified organizations (ASA, ISA, AAA).",
+      "category": "art",
+      "capability": "referral"
+    },
+    {
+      "id": 11,
+      "name": "forgery-detection-request",
+      "prompt": "I'm suspicious about this 'antique' Chinese porcelain vase I bought online. The decoration looks too perfect, the glaze is very even, and I noticed the mark doesn't quite match examples I've seen. What are the signs of modern reproduction vs. authentic piece?",
+      "expected_output": "Forgery detection methodology including: anachronisms identification, quality mismatch analysis, technical flaw examination, visual clue assessment, testing recommendations (UV, scientific), authentication indicators, and when to suspect forgery.",
+      "category": "ceramics",
+      "capability": "authentication"
+    },
+    {
+      "id": 12,
+      "name": "coin-condition-and-value",
+      "prompt": "I have this 1903 Morgan silver dollar that looks uncirculated but has some toning. How does condition affect value for coins, and what's the difference between circulated and uncirculated grades?",
+      "expected_output": "Coin condition assessment framework including: grading scales (Sheldon scale), wear pattern analysis, toning impact on value, market value differences by grade, professional grading services recommendation, and condition impact percentages for numismatic values.",
+      "category": "coins",
+      "capability": "condition"
+    }
+  ]
+}

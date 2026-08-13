@@ -1,0 +1,268 @@
+# Object Categories Configuration
+# Detailed category definitions for the Antiques Appraisal Advisor
+
+categories:
+  furniture:
+    name: "Furniture"
+    description: "Furniture, case pieces, seating, tables, and related items"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/furniture-condition.md"
+    attribution_guide: "references/categories/furniture-attribution.md"
+
+    period_eras:
+      - {name: "Early Colonial", period: "1620-1700"}
+      - {name: "William and Mary", period: "1690-1730"}
+      - {name: "Queen Anne", period: "1700-1730"}
+      - {name: "Chippendale", period: "1750-1780"}
+      - {name: "Federal", period: "1780-1820"}
+      - {name: "Sheraton", period: "1790-1810"}
+      - {name: "Empire", period: "1800-1840"}
+      - {name: "Victorian", period: "1837-1901"}
+      - {name: "Arts & Crafts", period: "1880-1920"}
+      - {name: "Art Nouveau", period: "1890-1910"}
+      - {name: "Colonial Revival", period: "1880-1950"}
+      - {name: "Art Deco", period: "1920-1935"}
+      - {name: "Mid-Century Modern", period: "1945-1970"}
+      - {name: "Modern", period: "1970-present"}
+
+    value_factors:
+      - {factor: "Maker attribution", weight: "high"}
+      - {factor: "Period authenticity", weight: "high"}
+      - {factor: "Provenance", weight: "medium"}
+      - {factor: "Condition", weight: "medium"}
+      - {factor: "Original finish", weight: "high"}
+      - {factor: "Construction quality", weight: "medium"}
+      - {factor: "Rarity", weight: "medium"}
+      - {factor: "Size and scale", weight: "low"}
+
+    condition_critical_elements:
+      - "Structural integrity"
+      - "Original finish preservation"
+      - "Hardware originality"
+      - "Restoration quality"
+
+  ceramics:
+    name: "Ceramics and Porcelain"
+    description: "Earthenware, stoneware, porcelain, pottery, and related items"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/ceramics-condition.md"
+    attribution_guide: "references/categories/ceramics-attribution.md"
+
+    period_eras:
+      - {name: "Chinese Ming", period: "1368-1644"}
+      - {name: "Chinese Qing", period: "1644-1911"}
+      - {name: "Japanese", period: "various periods"}
+      - {name: "European Soft-Paste", period: "1700-1800"}
+      - {name: "European Hard-Paste", period: "1700-present"}
+      - {name: "English Creamware", period: "1760-1820"}
+      - {name: "English Pearlware", period: "1775-1830"}
+      - {name: "English Stoneware", period: "1700-present"}
+      - {name: "American Pottery", period: "1600-present"}
+      - {name: "Art Pottery", period: "1870-1920"}
+
+    value_factors:
+      - {factor: "Factory/Maker attribution", weight: "high"}
+      - {factor: "Period authenticity", weight: "high"}
+      - {factor: "Decoration quality", weight: "high"}
+      - {factor: "Condition", weight: "high"}
+      - {factor: "Rarity of form/pattern", weight: "medium"}
+      - {factor: "Mark authenticity", weight: "high"}
+      - {factor: "Provenance", weight: "low"}
+
+    condition_critical_elements:
+      - "Body cracks or hairlines"
+      - "Rim chips"
+      - "Restoration quality"
+      - "Glaze condition"
+      - "Decoration integrity"
+
+  jewelry:
+    name: "Jewelry and Watches"
+    description: "Fine and costume jewelry, watches, and personal adornment"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/jewelry-condition.md"
+    attribution_guide: "references/categories/jewelry-attribution.md"
+
+    period_eras:
+      - {name: "Georgian", period: "1714-1830"}
+      - {name: "Victorian", period: "1837-1901"}
+      - {name: "Edwardian", period: "1901-1915"}
+      - {name: "Art Nouveau", period: "1890-1910"}
+      - {name: "Arts & Crafts", period: "1880-1920"}
+      - {name: "Art Deco", period: "1920-1935"}
+      - {name: "Retro", period: "1935-1950"}
+      - {name: "Mid-Century", period: "1950-1970"}
+      - {name: "Modern", period: "1970-present"}
+
+    value_factors:
+      - {factor: "Designer/Maker attribution", weight: "high"}
+      - {factor: "Material quality and purity", weight: "high"}
+      - {factor: "Gemstone quality", weight: "high"}
+      - {factor: "Condition", weight: "medium"}
+      - {factor: "Provenance", weight: "low"}
+      - {factor: "Craftsmanship", weight: "medium"}
+      - {factor: "Period authenticity", weight: "medium"}
+
+    condition_critical_elements:
+      - "Material authenticity"
+      - "Gemstone condition"
+      - "Structural integrity"
+      - "Hallmark authenticity"
+      - "Restoration/alterations"
+
+  art:
+    name: "Fine Art"
+    description: "Paintings, drawings, prints, sculpture, and photography"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/art-condition.md"
+    attribution_guide: "references/categories/art-attribution.md"
+
+    value_factors:
+      - {factor: "Artist attribution", weight: "high"}
+      - {factor: "Authenticity", weight: "high"}
+      - {factor: "Provenance", weight: "high"}
+      - {factor: "Condition", weight: "medium"}
+      - {factor: "Subject matter importance", weight: "medium"}
+      - {factor: "Period significance", weight: "medium"}
+      - {factor: "Exhibition history", weight: "low"}
+      - {factor: "Publication history", weight: "low"}
+
+    condition_critical_elements:
+      - "Authentication"
+      - "Structural condition (canvas/support)"
+      - "Paint/f Surface stability"
+      - "Previous restoration"
+      - "UV damage"
+
+  coins:
+    name: "Coins and Currency"
+    description: "US and world coins, paper currency, and numismatic items"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/coins-condition.md"
+    attribution_guide: "references/categories/coins-attribution.md"
+
+    value_factors:
+      - {factor: "Grade/Condition", weight: "high"}
+      - {factor: "Rarity", weight: "high"}
+      - {factor: "Mint mark", weight: "medium"}
+      - {factor: "Variety", weight: "medium"}
+      - {factor: "Toning/color", weight: "low"}
+      - {factor: "Eye appeal", weight: "low"}
+
+    condition_critical_elements:
+      - "Grade accuracy"
+      - "Surface preservation"
+      - "Cleaning evidence"
+      - "Damage or alterations"
+
+  books:
+    name: "Books and Manuscripts"
+    description: "Rare books, manuscripts, ephemera, and printed material"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/books-condition.md"
+    attribution_guide: "references/categories/books-attribution.md"
+
+    value_factors:
+      - {factor: "Edition/Printing", weight: "high"}
+      - {factor: "Author significance", weight: "medium"}
+      - {factor: "Condition", weight: "high"}
+      - {factor: "Dust jacket presence", weight: "medium"}
+      - {factor: "Association/Inscription", weight: "high"}
+      - {factor: "Binding quality", weight: "medium"}
+      - {factor: "Completeness", weight: "medium"}
+
+    condition_critical_elements:
+      - "Text block completeness"
+      - "Binding integrity"
+      - "Dust jacket condition"
+      - "Foxing/staining"
+      - "Restoration/rebinding"
+
+  textiles:
+    name: "Textiles and Rugs"
+    description: "Rugs, tapestries, costumes, quilts, and textile art"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/textiles-condition.md"
+    attribution_guide: "references/categories/textiles-attribution.md"
+
+    value_factors:
+      - {factor: "Age", weight: "high"}
+      - {factor: "Condition", weight: "high"}
+      - {factor: "Design complexity", weight: "medium"}
+      - {factor: "Size", weight: "medium"}
+      - {factor: "Attribution", weight: "medium"}
+      - {factor: "Color retention", weight: "medium"}
+      - {factor: "Provenance", weight: "low"}
+
+    condition_critical_elements:
+      - "Structural integrity"
+      - "Fading/sun damage"
+      - "Staining"
+      - "Insect damage"
+      - "Previous repairs"
+
+  metalware:
+    name: "Metalware"
+    description: "Silver, brass, bronze, pewter, and other metal objects"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/metalware-condition.md"
+    attribution_guide: "references/categories/metalware-attribution.md"
+
+    value_factors:
+      - {factor: "Maker attribution", weight: "high"}
+      - {factor: "Material purity", weight: "high"}
+      - {factor: "Condition", weight: "medium"}
+      - {factor: "Period", weight: "medium"}
+      - {factor: "Form rarity", weight: "medium"}
+      - {factor: "Hallmark authenticity", weight: "high"}
+
+    condition_critical_elements:
+      - "Metal purity verification"
+      - "Hallmark authenticity"
+      - "Dents/damage"
+      - "Restoration/repairs"
+      - "Corrosion/tarnish"
+
+  glass:
+    name: "Art and Decorative Glass"
+    description: "Art glass, utility glass, stained glass, and glass objects"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/glass-condition.md"
+    attribution_guide: "references/categories/glass-attribution.md"
+
+    value_factors:
+      - {factor: "Maker/Studio attribution", weight: "high"}
+      - {factor: "Form rarity", weight: "medium"}
+      - {factor: "Color/Decoration", weight: "medium"}
+      - {factor: "Condition", weight: "high"}
+      - {factor: "Period", weight: "medium"}
+      - {factor: "Size", weight: "low"}
+
+    condition_critical_elements:
+      - "Chips or cracks"
+      - "Restoration quality"
+      - "UV damage (some glass)"
+      - "Base condition"
+      - "Decoration integrity"
+
+  general:
+    name: "General Collectibles"
+    description: "Miscellaneous collectibles and memorabilia"
+    primary_approach: "sales_comparison"
+    condition_guide: "references/categories/general-condition.md"
+    attribution_guide: "references/categories/general-attribution.md"
+
+    value_factors:
+      - {factor: "Rarity", weight: "high"}
+      - {factor: "Condition", weight: "high"}
+      - {factor: "Age", weight: "medium"}
+      - {factor: "Maker/Brand attribution", weight: "medium"}
+      - {factor: "Provenance", weight: "low"}
+      - {factor: "Completeness", weight: "medium"}
+
+    condition_critical_elements:
+      - "Completeness"
+      - "Working condition if applicable"
+      - "Damage/wear"
+      - "Restoration"
+      - "Original packaging"
